@@ -37,11 +37,15 @@
       <a href="#prestasi">Prestasi</a>
     </nav>
     <a class="pill" href="https://github.com/adilmuslimsaputra87" target="_blank" rel="noopener">GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
+    <div class="progress" aria-hidden="true"></div>
   </header>
   <main>
     <section id="atas" class="hero" aria-labelledby="judul">
-      <div class="light"></div>
-      <img class="portrait" src="assets/profil.webp" width="1086" height="1448" alt="" fetchpriority="high">
+      <div class="atmosphere" aria-hidden="true"><div class="light"></div></div>
+      <div class="glow" aria-hidden="true"></div>
+      <div class="photo">
+        <img class="portrait" src="assets/profil.webp" width="800" height="1210" alt="Adil Muslim Saputra mengenakan jas almamater UHAMKA" fetchpriority="high">
+      </div>
       <div class="identity">
         <p class="role">
           <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M16 0v32M0 16h32M4.7 4.7l22.6 22.6M4.7 27.3 27.3 4.7" stroke="currentColor" stroke-width="4"/></svg>
@@ -49,21 +53,27 @@
         </p>
         <h1 id="judul" aria-label="Adil Muslim Saputra">Adil Muslim<br>Saputra</h1>
       </div>
-      <a class="scroll" href="#tentang" aria-label="Gulir ke bagian tentang saya">
+      <a class="scroll" href="#tentang" aria-label="Gulir ke bawah · Tentang saya">
         <svg class="orbit" viewBox="0 0 100 100" aria-hidden="true">
           <defs><path d="M50 50m-39 0a39 39 0 1 1 78 0a39 39 0 1 1-78 0" id="circle"/></defs>
-          <text fill="currentColor"><textPath href="#circle" textLength="245">GULIR KE BAWAH · GULIR KE BAWAH · </textPath></text>
+          <text fill="currentColor"><textPath href="#circle" textLength="245">GULIR KE BAWAH · TENTANG SAYA · </textPath></text>
         </svg>
         <svg class="down" aria-hidden="true"><use href="#arrow"/></svg>
       </a>
       <div class="loc">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.6" ry="10"/><path d="M2 12h20M4 6.25Q12 10 20 6.25M4 17.75Q12 14 20 17.75"/></svg>
-        Jakarta, Indonesia <span></span><time id="jam">WIB</time>
+        <span class="city">Jakarta, Indonesia</span><time id="jam">WIB</time>
+        <button type="button" id="motion" hidden aria-label="Jeda animasi" title="Jeda animasi">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+            <path class="pause" d="M6 4h4v16H6zm8 0h4v16h-4z"/>
+            <path class="play" d="M6 3v18l14-9z"/>
+          </svg>
+        </button>
       </div>
     </section>
     <section class="container intro" id="tentang" aria-labelledby="about">
-      <h2 class="label" id="about"><span>01 / Tentang saya</span></h2>
-      <p class="lead">Saya Adil, pengembang frontend di Jakarta. Saya merancang alur pengguna dan membangun antarmuka web serta aplikasi Flutter.</p>
+      <h2 class="label" id="about"><sup>01</sup><span>Tentang saya</span></h2>
+      <p class="lead">Saya Adil, pengembang frontend di Jakarta. Saya merancang alur pengguna untuk web dan membangun aplikasi dengan Flutter.</p>
       <div class="info">
         <div>
           <h3>Pendidikan</h3>
@@ -84,7 +94,7 @@
             <div class="phone"><b>SkillBridge AI</b><strong>Jalur karier</strong><div class="ring">85%</div><b>Frontend Developer</b><small>Kecocokan keahlian</small><div class="steps">HTML　 CSS　 React</div></div>
           </div>
           <div class="copy"><h3>Frontend Developer</h3><p>Saya membangun layar dan alur pengguna untuk aplikasi pengembangan karier berbasis AI dengan Flutter, lalu menghubungkannya ke layanan backend Supabase.</p>
-          <a class="pill" href="https://github.com/munggar/skillBridge-ai" target="_blank" rel="noopener">Repositori tim <svg aria-hidden="true"><use href="#out"/></svg></a></div>
+          <a class="pill" aria-label="Repositori tim SkillBridge AI" href="https://github.com/munggar/skillBridge-ai" target="_blank" rel="noopener">Repositori tim <svg aria-hidden="true"><use href="#out"/></svg></a></div>
         </div>
       </details>
       <details>
@@ -92,7 +102,7 @@
         <div class="project">
           <div class="art course" aria-hidden="true"><div class="screen"><b>CourseRecom</b><strong>Rekomendasi mata kuliah</strong><div class="rows"><span>Pemrograman Web</span><span>Basis Data</span><span>Analisis Sistem</span></div></div></div>
           <div class="copy"><h3>Frontend Developer</h3><p>Saya membuat dasbor akademik, alur autentikasi, serta fitur unggah dan pratinjau KHS. Saya juga mengintegrasikan REST API untuk menampilkan rekomendasi mata kuliah.</p>
-          <a class="pill" href="https://github.com/adilmuslimsaputra87/CourseRecom" target="_blank" rel="noopener">Lihat di GitHub <svg aria-hidden="true"><use href="#out"/></svg></a></div>
+          <a class="pill" aria-label="Lihat di GitHub, CourseRecom" href="https://github.com/adilmuslimsaputra87/CourseRecom" target="_blank" rel="noopener">Lihat di GitHub <svg aria-hidden="true"><use href="#out"/></svg></a></div>
         </div>
       </details>
       <details>
@@ -100,7 +110,7 @@
         <div class="project">
           <div class="art shop" aria-hidden="true"><div class="paper"><b>WarungPintar</b><div class="rows"><span>Kopi susu</span><span>Teh manis</span><span>Roti bakar</span></div><strong>Rp32.000</strong><div class="barcode"></div></div></div>
           <div class="copy"><h3>Frontend Developer</h3><p>Saya mengembangkan antarmuka dasbor, kasir, produk, transaksi, kasbon, dan laporan. Alurnya mendukung pemilik warung yang perlu bekerja saat koneksi internet terputus.</p>
-          <a class="pill" href="https://github.com/adilmuslimsaputra87/WarungPintarV2" target="_blank" rel="noopener">Lihat di GitHub <svg aria-hidden="true"><use href="#out"/></svg></a></div>
+          <a class="pill" aria-label="Lihat di GitHub, WarungPintarV2" href="https://github.com/adilmuslimsaputra87/WarungPintarV2" target="_blank" rel="noopener">Lihat di GitHub <svg aria-hidden="true"><use href="#out"/></svg></a></div>
         </div>
       </details>
       <details>
@@ -108,7 +118,7 @@
         <div class="project">
           <div class="art climate" aria-hidden="true"><div class="screen"><b>Humidity Monitor</b><strong>26,4 °C　 68%</strong><svg viewBox="0 0 300 80" fill="none" stroke="currentColor" stroke-width="2"><path d="m0 53 20-12 20 4 20-20 20 7 20-10 20 18 20-5 20 13 20-26 20-8 20 9 20-16 20 12 20 2 20-10"/><path opacity=".4" d="m0 70 20-10 20 11 20-26 20 12 20-8 20 10 20-3 20 11 20-15 20 8 20-13 20 3 20-15 20 11 20-10"/></svg></div></div>
           <div class="copy"><h3>Frontend Developer</h3><p>Saya membangun dasbor yang menampilkan perubahan suhu dan kelembapan secara langsung. Pengguna bisa memeriksa status perangkat dan menelusuri riwayat pembacaan sensor.</p>
-          <a class="pill" href="https://github.com/adilmuslimsaputra87/IOT_UAS" target="_blank" rel="noopener">Lihat di GitHub <svg aria-hidden="true"><use href="#out"/></svg></a></div>
+          <a class="pill" aria-label="Lihat di GitHub, Humidity Monitor" href="https://github.com/adilmuslimsaputra87/IOT_UAS" target="_blank" rel="noopener">Lihat di GitHub <svg aria-hidden="true"><use href="#out"/></svg></a></div>
         </div>
       </details>
       <p class="note">Ilustrasi proyek menggunakan data contoh.</p>
@@ -116,7 +126,7 @@
     <section id="keahlian" class="container" aria-labelledby="skills">
       <h2 id="skills"><sup>03</sup><span>Keahlian</span></h2>
       <div class="line"><h3>Frontend</h3><ul><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React</li><li>Vite</li><li>Flutter</li><li>UI responsif</li></ul></div>
-      <div class="line"><h3>Desain &amp; styling<small>Alat pendukung</small></h3><ul><li>Bootstrap</li><li>Tailwind CSS</li><li>Figma</li></ul></div>
+      <div class="line"><h3>Desain &amp; gaya UI<small>Alat pendukung</small></h3><ul><li>Bootstrap</li><li>Tailwind CSS</li><li>Figma</li></ul></div>
       <div class="line"><h3>Integrasi &amp; alat</h3><ul><li>Integrasi REST API</li><li>Fetch API</li><li>Git</li><li>GitHub</li><li>Integrasi Supabase</li><li>Chart.js</li><li>Socket.IO</li></ul></div>
     </section>
     <section class="container" id="prestasi" aria-labelledby="awards">
@@ -133,5 +143,6 @@
       <div class="end"><span>© Adil Muslim Saputra</span><a href="#atas">Kembali ke atas <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
     </div>
   </footer>
+  <div class="follower" aria-hidden="true"></div>
 </body>
 </html>

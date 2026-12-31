@@ -20,17 +20,44 @@ document.addEventListener('keydown', event => {
   }
 });
 header.addEventListener('focusout', event => {
-  if (!header.contains(event.relatedTarget)) setMenu(false);
+  if (event.relatedTarget && !header.contains(event.relatedTarget)) setMenu(false);
 });
 matchMedia('(max-width:760px)').addEventListener('change', () => setMenu(false));
 
+const links = Array.from(document.querySelectorAll('#nav a'));
+const sections = links.map(link => document.querySelector(link.hash));
+const progress = document.querySelector('.progress');
+let current = -1;
 function updateHeader() {
-  const halfBar = header.offsetHeight / 2;
-  header.classList.toggle('paper', hero.getBoundingClientRect().bottom <= header.offsetHeight + 1);
-  header.classList.toggle('inverse', footer.getBoundingClientRect().top < halfBar);
+  const bar = header.offsetHeight;
+  const y = window.scrollY;
+  const max = document.documentElement.scrollHeight - innerHeight;
+  const heroEnd = hero.getBoundingClientRect().bottom;
+  const footerStart = footer.getBoundingClientRect().top;
+  const active = sections.findLastIndex(section =>
+    section.getBoundingClientRect().top <= bar + innerHeight * 0.2
+  );
+  header.classList.toggle('shaded', y > bar);
+  header.classList.toggle('paper', heroEnd <= bar + 1);
+  header.classList.toggle('inverse', footerStart < bar / 2);
+  if (current !== active) {
+    links[current]?.removeAttribute('aria-current');
+    links[active]?.setAttribute('aria-current','location');
+    current = active;
+  }
+  progress.style.transform = 'scaleX(' + Math.max(0, Math.min(1, y / (max || 1))) + ')';
 }
-window.addEventListener('scroll', updateHeader, {passive:true});
-window.addEventListener('resize', updateHeader);
+let pendingFrame;
+function scheduleUpdate() {
+  if (pendingFrame) return;
+  pendingFrame = requestAnimationFrame(() => {
+    pendingFrame = null;
+    updateHeader();
+  });
+}
+window.addEventListener('scroll', scheduleUpdate, {passive:true});
+window.addEventListener('resize', scheduleUpdate);
+new ResizeObserver(scheduleUpdate).observe(document.body);
 updateHeader();
 
 const jakarta = new Intl.DateTimeFormat('en-GB', {
