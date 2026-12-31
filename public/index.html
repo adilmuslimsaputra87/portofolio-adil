@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adil Muslim Saputra — Frontend Developer</title>
+  <meta name="description" content="Portofolio Adil Muslim Saputra, mahasiswa Sistem dan Teknologi Informasi UHAMKA di Jakarta. Jelajahi proyek web dan aplikasi Flutter, keahlian, serta prestasi saya.">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="favicon.svg">
+  <link rel="preload" href="assets/Inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/cahaya.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="out" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="arrow" viewBox="0 0 32 32"><path d="M16 2v27M5 18l11 11 11-11" stroke="currentColor" fill="none" stroke-width="1.5"/></symbol>
+    <symbol id="mark" viewBox="0 0 98 30">
+      <path d="M0 29 14 1h7l13 28h-8L17.4 9.6 8 29Zm13 0 4.2-9 4.2 9ZM34 29V1h8.8l7.6 16L58 1h8.5v28H59V13l-7.1 15h-3.4l-7.1-15v16ZM69.5 20.2h7.4c.5 2.7 2.5 4 6.8 4 3.8 0 5.8-1 5.8-2.9 0-2.1-2.9-2.6-8.5-3.4-7.2-1-10.8-3.3-10.8-8.6 0-5.6 5.2-9.2 13-9.2 8.1 0 12.7 3.4 13.2 9.5H89c-.4-2.6-2.6-3.7-6-3.7-3.1 0-5.2 1-5.2 2.7 0 1.9 2.6 2.4 8.2 3.2 7.6 1.1 11.2 3.3 11.2 8.8 0 5.9-5 9.4-13.7 9.4-8.5 0-13.6-3.6-14-9.8Z" fill="currentColor"/>
+    </symbol>
+  </svg>
+  <a href="#tentang" class="skip">Lewati pembuka</a>
+  <header>
+    <a class="brand" href="#atas" aria-label="Adil Muslim Saputra, beranda"><svg aria-hidden="true"><use href="#mark"/></svg></a>
+    <button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Buka menu"><span></span><span></span></button>
+    <nav aria-label="Navigasi utama" id="nav">
+      <a href="#tentang">Tentang</a>
+      <a href="#proyek">Proyek</a>
+      <a href="#keahlian">Keahlian</a>
+      <a href="#prestasi">Prestasi</a>
+    </nav>
+    <a class="pill" href="https://github.com/adilmuslimsaputra87" target="_blank" rel="noopener">GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
+  </header>
+  <main>
+    <section id="atas" class="hero" aria-labelledby="judul">
+      <div class="light"></div>
+      <img class="portrait" src="assets/profil.webp" width="1086" height="1448" alt="" fetchpriority="high">
+      <div class="identity">
+        <p class="role">
+          <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M16 0v32M0 16h32M4.7 4.7l22.6 22.6M4.7 27.3 27.3 4.7" stroke="currentColor" stroke-width="4"/></svg>
+          Frontend Developer
+        </p>
+        <h1 id="judul">Adil Muslim<br>Saputra</h1>
+      </div>
+      <a class="scroll" href="#tentang" aria-label="Gulir ke bagian tentang saya">
+        <svg class="orbit" viewBox="0 0 100 100" aria-hidden="true">
+          <defs><path d="M50 50m-39 0a39 39 0 1 1 78 0a39 39 0 1 1-78 0" id="circle"/></defs>
+          <text fill="currentColor"><textPath href="#circle" textLength="245">GULIR KE BAWAH · GULIR KE BAWAH · </textPath></text>
+        </svg>
+        <svg class="down" aria-hidden="true"><use href="#arrow"/></svg>
+      </a>
+      <div class="loc">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.6" ry="10"/><path d="M2 12h20M4 6.25Q12 10 20 6.25M4 17.75Q12 14 20 17.75"/></svg>
+        Jakarta, Indonesia <span></span><time id="jam">WIB</time>
+      </div>
+    </section>
+    <section class="container intro" id="tentang" aria-labelledby="about">
+      <h2 class="label" id="about">01 / Tentang saya</h2>
+      <p class="lead">Saya Adil, pengembang frontend di Jakarta. Saya merancang alur pengguna dan membangun antarmuka web serta aplikasi Flutter.</p>
+      <div class="info">
+        <div>
+          <h3>Pendidikan</h3>
+          <p>S1 Sistem dan Teknologi Informasi<br>Universitas Muhammadiyah Prof. Dr. HAMKA</p>
+          <small>2024 – 2028 (perkiraan lulus) · IPK 3,46</small>
+          <p>SMA Muhammadiyah Ahmad Dahlan Metro</p>
+          <small>2021 – 2024</small>
+        </div>
+        <div><h3>Bahasa</h3><p>Indonesia <small>Lancar</small></p><p>Inggris <small>Menengah</small></p></div>
+      </div>
+    </section>
+    <section id="proyek" class="container" aria-labelledby="work">
+      <h2 id="work"><sup>02</sup>Proyek pilihan</h2>
+      <details open>
+        <summary><span>SkillBridge AI</span><small>Flutter, Supabase</small></summary>
+        <div class="project">
+          <div class="art careers" aria-hidden="true">
+            <div class="phone"><b>SkillBridge AI</b><strong>Jalur karier</strong><div class="ring">85%</div><b>Frontend Developer</b><small>Kecocokan keahlian</small><div class="steps">HTML　 CSS　 React</div></div>
+          </div>
+          <div class="copy"><h3>Frontend Developer</h3><p>Saya membangun layar dan alur pengguna untuk aplikasi pengembangan karier berbasis AI dengan Flutter, lalu menghubungkannya ke layanan backend Supabase.</p>
+          <a class="pill" href="https://github.com/munggar/skillBridge-ai" target="_blank" rel="noopener">Repositori tim <svg aria-hidden="true"><use href="#out"/></svg></a></div>
+        </div>
+      </details>
+      <details>
+        <summary><span>CourseRecom</span><small>React, Vite, JavaScript</small></summary>
+        <div class="project">
+          <div class="art course" aria-hidden="true"><div class="screen"><b>CourseRecom</b><strong>Rekomendasi mata kuliah</strong><div class="rows"><span>Pemrograman Web</span><span>Basis Data</span><span>Analisis Sistem</span></div></div></div>
+          <div class="copy"><h3>Frontend Developer</h3><p>Saya membuat dasbor akademik, alur autentikasi, serta fitur unggah dan pratinjau KHS. Saya juga mengintegrasikan REST API untuk menampilkan rekomendasi mata kuliah.</p>
+          <a class="pill" href="https://github.com/adilmuslimsaputra87/CourseRecom" target="_blank" rel="noopener">Lihat di GitHub <svg aria-hidden="true"><use href="#out"/></svg></a></div>
+        </div>
+      </details>
+      <details>
+        <summary><span>WarungPintarV2</span><small>HTML, CSS, JavaScript</small></summary>
+        <div class="project">
+          <div class="art shop" aria-hidden="true"><div class="paper"><b>WarungPintar</b><div class="rows"><span>Kopi susu</span><span>Teh manis</span><span>Roti bakar</span></div><strong>Rp32.000</strong><div class="barcode"></div></div></div>
+          <div class="copy"><h3>Frontend Developer</h3><p>Saya mengembangkan antarmuka dasbor, kasir, produk, transaksi, kasbon, dan laporan. Alurnya mendukung pemilik warung yang perlu bekerja saat koneksi internet terputus.</p>
+          <a class="pill" href="https://github.com/adilmuslimsaputra87/WarungPintarV2" target="_blank" rel="noopener">Lihat di GitHub <svg aria-hidden="true"><use href="#out"/></svg></a></div>
+        </div>
+      </details>
+      <details>
+        <summary><span>Humidity Monitor</span><small>HTML, CSS, JavaScript</small></summary>
+        <div class="project">
+          <div class="art climate" aria-hidden="true"><div class="screen"><b>Humidity Monitor</b><strong>26,4 °C　 68%</strong><svg viewBox="0 0 300 80" fill="none" stroke="currentColor" stroke-width="2"><path d="m0 53 20-12 20 4 20-20 20 7 20-10 20 18 20-5 20 13 20-26 20-8 20 9 20-16 20 12 20 2 20-10"/><path opacity=".4" d="m0 70 20-10 20 11 20-26 20 12 20-8 20 10 20-3 20 11 20-15 20 8 20-13 20 3 20-15 20 11 20-10"/></svg></div></div>
+          <div class="copy"><h3>Frontend Developer</h3><p>Saya membangun dasbor yang menampilkan perubahan suhu dan kelembapan secara langsung. Pengguna bisa memeriksa status perangkat dan menelusuri riwayat pembacaan sensor.</p>
+          <a class="pill" href="https://github.com/adilmuslimsaputra87/IOT_UAS" target="_blank" rel="noopener">Lihat di GitHub <svg aria-hidden="true"><use href="#out"/></svg></a></div>
+        </div>
+      </details>
+      <p class="note">Ilustrasi proyek menggunakan data contoh.</p>
+    </section>
+    <section id="keahlian" class="container" aria-labelledby="skills">
+      <h2 id="skills"><sup>03</sup>Keahlian</h2>
+      <div class="line"><h3>Frontend</h3><ul><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React</li><li>Vite</li><li>Flutter</li><li>UI responsif</li></ul></div>
+      <div class="line"><h3>Desain &amp; styling<small>Alat pendukung</small></h3><ul><li>Bootstrap</li><li>Tailwind CSS</li><li>Figma</li></ul></div>
+      <div class="line"><h3>Integrasi &amp; alat</h3><ul><li>Integrasi REST API</li><li>Fetch API</li><li>Git</li><li>GitHub</li><li>Integrasi Supabase</li><li>Chart.js</li><li>Socket.IO</li></ul></div>
+    </section>
+    <section class="container" id="prestasi" aria-labelledby="awards">
+      <h2 id="awards"><sup>04</sup>Prestasi &amp; pelatihan</h2>
+      <div class="line"><h3>Medali emas <small>Nasional · 2026</small></h3><div><h4>Kompetisi Mahasiswa Muhammadiyah</h4><p>Pengembangan Aplikasi Perangkat Lunak · AST-PTMA</p></div></div>
+      <div class="line"><h3>Semifinalis <small>2026</small></h3><div><h4>STACK GDGoC ITB Hackathon</h4><p>Tim CodeMu</p></div></div>
+      <div class="line"><h3>Bootcamp <small>2026</small></h3><div><h4>I-FEST X</h4><p>Web3, smart contract, MetaMask, Remix IDE, testnet, NFT, dan integrasi dompet digital.</p></div></div>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <p class="label">Profil GitHub</p>
+      <a class="handle" href="https://github.com/adilmuslimsaputra87" target="_blank" rel="noopener">@adilmuslimsaputra87 <svg aria-hidden="true"><use href="#out"/></svg></a>
+      <div class="end"><span>© Adil Muslim Saputra</span><a href="#atas">Kembali ke atas <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+    </div>
+  </footer>
+</body>
+</html>
