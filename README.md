@@ -20,3 +20,9 @@ Ganti `public/assets/profil.webp` dengan foto berformat WebP menggunakan nama ya
 ## Vercel
 
 Impor repositori ini dengan direktori akar proyek di tingkat teratas. Pilih preset Other tanpa perintah build. Direktori keluaran `public` sudah diatur di `vercel.json`. Tidak perlu variabel lingkungan.
+
+## Animasi dan gulir
+
+- GSAP 3.15.1, ScrollTrigger, dan SplitText mengatur kemunculan kata per kata, kartu proyek, dan animasi saat penunjuk berada di atas ilustrasi. Pemberitahuan lisensi terdapat di awal setiap berkas GSAP.
+- Lenis 1.3.32 (MIT) menggunakan ticker GSAP untuk gulir roda mouse dan navigasi antarbagian. Gestur sentuh tetap menggunakan gulir bawaan perangkat.
+- Semua pustaka ada di `public/vendor`. Durasi, urutan, dan jarak animasi bisa diubah di `public/motion.js`. Pengaturan sistem untuk mengurangi gerakan menonaktifkan animasi dan penghalusan gulir.
